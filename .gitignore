@@ -1,0 +1,10 @@
+# Derived from 1123.pixel-metroidvania-maker-docs (same build)
+site/
+.build/
+__pycache__/
+*.pyc
+.venv/
+.cache/
+*.log
+bin/
+obj/

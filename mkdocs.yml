@@ -1,0 +1,88 @@
+# Derived from 1123.pixel-metroidvania-maker-docs/mkdocs.yml
+site_name: Pixel Shmup Maker
+site_description: User guides and reference manual for Pixel Shmup Maker.
+site_url: https://hyunter777.github.io/pixel-shmup-maker-docs/
+repo_url: https://github.com/hyunter777/pixel-shmup-maker-docs
+edit_uri: ''
+copyright: Copyright © FlyCat
+theme:
+  name: material
+  language: en
+  font: false
+  features:
+  - navigation.sections
+  - navigation.top
+  - navigation.footer
+  - search.suggest
+  - search.highlight
+  - content.code.copy
+  - content.tabs.link
+  palette:
+  - scheme: slate
+    primary: deep purple
+    accent: amber
+    toggle:
+      icon: material/weather-sunny
+      name: Switch to light mode
+  - scheme: default
+    primary: deep purple
+    accent: amber
+    toggle:
+      icon: material/weather-night
+      name: Switch to dark mode
+plugins:
+- search:
+    lang: en
+- i18n:
+    docs_structure: folder
+    languages:
+    - locale: en
+      name: English
+      default: true
+      build: true
+markdown_extensions:
+- admonition
+- attr_list
+- md_in_html
+- tables
+- pymdownx.details
+- pymdownx.superfences
+- pymdownx.tabbed:
+    alternate_style: true
+- toc:
+    permalink: true
+nav:
+- Introduction:
+  - Welcome: index.md
+  - Feature overview: introduction/features.md
+  - Requirements: introduction/requirements.md
+- Getting started:
+  - Installation: getting-started/installation.md
+  - Sample game: getting-started/sample-game.md
+  - Controls: getting-started/controls.md
+- Studio:
+  - Overview: studio/index.md
+  - Stages: studio/stages.md
+  - Patterns: studio/patterns.md
+  - Bosses: studio/bosses.md
+  - Enemies: studio/enemies.md
+  - Ships: studio/ships.md
+  - Rules: studio/rules.md
+- Making your game:
+  - Your own game: making/own-game.md
+  - Phones and tablets: making/phones.md
+  - How the game works: making/how-it-works.md
+  - Scripting: making/scripting.md
+- Reference:
+  - Menus: reference/menus.md
+  - Troubleshooting: reference/troubleshooting.md
+  - Folders and licenses: reference/folders-and-licenses.md
+  - Changelog: reference/changelog.md
+validation:
+  links:
+    not_found: warn
+    unrecognized_links: warn
+    anchors: warn
+  nav:
+    not_found: warn
+    omitted_files: warn
